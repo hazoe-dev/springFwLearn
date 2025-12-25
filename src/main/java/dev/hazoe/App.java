@@ -9,6 +9,7 @@ public class App {
 
         Alien obj1 = (Alien) context.getBean("alien1");
         obj1.code();
+        System.out.println(obj1.getAge());
 
     }
 }
