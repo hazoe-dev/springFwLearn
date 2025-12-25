@@ -7,7 +7,9 @@
 		http://www.springframework.org/schema/util https://www.springframework.org/schema/util/spring-util.xsd">
 
     <!-- bean definitions here -->
-    <bean id="alien" class="dev.hazoe.Alien">
+    <bean id="alien1" class="dev.hazoe.Alien"></bean>
 
-    </bean>
+    <bean id="alien2" class="dev.hazoe.Alien"></bean>
+
+    <bean id="lap" class="dev.hazoe.Laptop"></bean>
 </beans>
