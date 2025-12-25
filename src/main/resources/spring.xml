@@ -7,7 +7,9 @@
 		http://www.springframework.org/schema/util https://www.springframework.org/schema/util/spring-util.xsd">
 
     <!-- bean definitions here -->
-    <bean id="alien1" class="dev.hazoe.Alien" scope="singleton"></bean><!-- default scope is singleton -->
+    <bean id="alien1" class="dev.hazoe.Alien" scope="singleton"><!-- default scope is singleton -->
+        <property name="age" value="21"></property>
+    </bean>
 
     <bean id="alien2" class="dev.hazoe.Alien" scope="prototype"></bean>
 
