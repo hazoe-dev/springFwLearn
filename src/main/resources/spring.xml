@@ -9,9 +9,10 @@
     <!-- bean definitions here -->
     <bean id="alien1" class="dev.hazoe.Alien" scope="singleton"><!-- default scope is singleton -->
         <property name="age" value="21"></property>
+        <property name="lap" ref="lap1"></property>
     </bean>
 
     <bean id="alien2" class="dev.hazoe.Alien" scope="prototype"></bean>
 
-    <bean id="lap" class="dev.hazoe.Laptop"></bean>
+    <bean id="lap1" class="dev.hazoe.Laptop"></bean>
 </beans>
