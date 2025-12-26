@@ -11,13 +11,6 @@ public class App {
         Alien alien = (Alien) context.getBean("alien");
         alien.code();
         System.out.println(alien.getAge());
-        System.out.println("---Finish loading alien bean ---");
-
-        Desktop lazyDesktop = (Desktop) context.getBean("com2");
-        System.out.println("---Finish loading lazy Desktop bean ---");
-
-        Laptop nonLazyLaptop = (Laptop) context.getBean("com3");
-        System.out.println("---Finish loading non lazy Laptop bean ---");
 
     }
 }

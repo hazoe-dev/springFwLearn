@@ -7,16 +7,11 @@
 		http://www.springframework.org/schema/util https://www.springframework.org/schema/util/spring-util.xsd">
 
     <!-- bean definitions here -->
-    <!-- A non-lazy bean depends on a lazy bean -> it will load this dependable singleton bean while it is loaded -->
     <bean id="alien" class="dev.hazoe.Alien" autowire="byName">
-        <property name="com" ref="com1"/>
+        <property name="com">
+            <!--inner bean: can only be used by alien. -->
+            <bean id="laptop" class="dev.hazoe.Laptop"></bean>
+        </property>
     </bean>
 
-    <bean id="com1" class="dev.hazoe.Desktop" lazy-init="true"></bean>
-
-    <!-- This lazy bean will be loaded when you call getBean() -->
-    <bean id="com2" class="dev.hazoe.Desktop" lazy-init="true"></bean>
-
-    <!-- This non-lazy bean will be loaded when loading the context -->
-    <bean id="com3" class="dev.hazoe.Laptop"></bean>
 </beans>
