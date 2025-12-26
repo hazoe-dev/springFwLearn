@@ -7,26 +7,8 @@
 		http://www.springframework.org/schema/util https://www.springframework.org/schema/util/spring-util.xsd">
 
     <!-- bean definitions here -->
-    <bean id="alien1" class="dev.hazoe.Alien" scope="singleton"><!-- default scope is singleton -->
-        <property name="age" value="22"/>
-        <property name="com" ref="com"/>
+    <bean id="alien" class="dev.hazoe.Alien" autowire="byType"></bean>
 
-    </bean>
-    <!--Use can wire a bean to ref bean by explicit declare by the name and id:
-    com property wire to the com bean id-->
-    <bean id="com" class="dev.hazoe.Laptop"></bean>
-    <bean id="desk" class="dev.hazoe.Desktop"></bean>
-
-    <!--Autowire helps you map com bean with com ref byName-->
-    <bean id="alien2" class="dev.hazoe.Alien" autowire="byName">
-        <property name="age" value="25"/>
-    </bean>
-
-    <!--Autowire helps you map com bean with com ref byType
-    But here there are two beans -> need to explicit declaration-->
-    <bean id="alien3" class="dev.hazoe.Alien" autowire="byType">
-        <property name="age" value="29"/>
-        <property name="com" ref="desk"/>
-    </bean>
-
+    <bean id="com1" class="dev.hazoe.Laptop" primary="true"></bean>
+    <bean id="com2" class="dev.hazoe.Desktop"></bean>
 </beans>
