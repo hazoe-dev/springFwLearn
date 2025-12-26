@@ -1,15 +1,19 @@
 package dev.hazoe;
 
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
 
 @Component
 public class Alien {
+    private int age;
+    @Autowired
+    @Qualifier("desktop")
+    private Computer com;
+
     public Alien() {
         System.out.println("Alien object created..");
     }
-
-    private int age;
-    private Computer com;
 
     public int getAge() {
         return age;

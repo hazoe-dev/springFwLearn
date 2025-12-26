@@ -8,8 +8,8 @@ public class App {
     public static void main(String[] args) {
         ApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
 
-        Desktop obj2 = context.getBean(Desktop.class);
-        obj2.compile();
+        Alien obj = context.getBean(Alien.class);
+        obj.code();
 
     }
 }
