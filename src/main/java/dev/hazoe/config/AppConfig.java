@@ -1,22 +1,23 @@
 package dev.hazoe.config;
 
+import dev.hazoe.Alien;
+import dev.hazoe.Computer;
 import dev.hazoe.Desktop;
-import dev.hazoe.Laptop;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import org.springframework.context.annotation.Scope;
 
 @Configuration
 public class AppConfig {
     @Bean
-    @Scope("prototype")
     public Desktop desktop() {
         return new Desktop();
     }
 
-    //explicit valid name with name list in @Bean
-    @Bean(name = {"Beast", "computer1","lap","laptop1"})
-    public Laptop laptop() {
-        return new Laptop();
+    @Bean
+    public Alien alien(Computer computer){ //auto wire with Bean (laptop or desktop), only in case there is one type.
+        Alien obj = new Alien();
+        obj.setAge(25);
+        obj.setCom(computer);
+        return obj;
     }
 }
