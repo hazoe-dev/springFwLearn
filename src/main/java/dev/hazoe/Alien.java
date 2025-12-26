@@ -9,7 +9,7 @@ public class Alien {
     private int age;
     private Computer com;
     @Autowired
-    public Alien(@Qualifier("lap") Computer com) {
+    public Alien(@Qualifier("laptop") Computer com) {
         System.out.println("Alien object created..");
         this.com = com;
     }

@@ -3,7 +3,7 @@ package dev.hazoe;
 import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Component;
 
-@Component("lap")
+@Component
 public class Laptop implements Computer {
     public Laptop() {
         System.out.println("Laptop object created..");
