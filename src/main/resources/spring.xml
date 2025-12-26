@@ -9,9 +9,12 @@
     <!-- bean definitions here -->
     <bean id="alien" class="dev.hazoe.Alien" autowire="byName">
         <property name="com">
-            <!--inner bean: can only be used by alien. -->
-            <bean id="laptop" class="dev.hazoe.Laptop"></bean>
+            <bean class="dev.hazoe.Desktop"></bean>
         </property>
     </bean>
 
+
+    <bean class="dev.hazoe.Desktop"></bean>
+
+    <bean class="dev.hazoe.Laptop" primary="true"></bean>
 </beans>
