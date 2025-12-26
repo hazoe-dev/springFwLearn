@@ -9,7 +9,11 @@ public class App {
         ApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
 
         Alien obj = context.getBean(Alien.class);
+        System.out.println(obj.getAge());
         obj.code();
+
+        Laptop obj1 = context.getBean(Laptop.class);
+        obj1.compile();
 
     }
 }
