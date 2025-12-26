@@ -8,9 +8,10 @@ import org.springframework.stereotype.Component;
 public class Alien {
     private int age;
     private Computer com;
-
-    public Alien() {
+    @Autowired
+    public Alien(@Qualifier("lap") Computer com) {
         System.out.println("Alien object created..");
+        this.com = com;
     }
 
     public int getAge() {
@@ -25,7 +26,6 @@ public class Alien {
         return com;
     }
 
-    @Autowired
     public void setCom(Computer com) {
         System.out.println("setter");
         this.com = com;
