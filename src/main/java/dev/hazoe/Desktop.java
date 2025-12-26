@@ -6,7 +6,7 @@ public class Desktop implements Computer {
     }
 
     @Override
-    public void compile(){
+    public void compile() {
         System.out.println("Compiling using a desktop.");
     }
 }
