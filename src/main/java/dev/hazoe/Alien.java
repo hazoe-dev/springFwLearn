@@ -2,6 +2,10 @@ package dev.hazoe;
 
 
 public class Alien {
+    public Alien() {
+        System.out.println("Alien object created..");
+    }
+
     private int age;
     private Computer com;
 
