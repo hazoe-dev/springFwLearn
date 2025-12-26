@@ -12,8 +12,9 @@ public class App {
         Desktop desktop = context.getBean("desktop", Desktop.class);
         desktop.compile();
 
-        Laptop laptop = context.getBean("Beast", Laptop.class);
-        laptop.compile();
+        Desktop desktop1 = context.getBean("desktop", Desktop.class);
+        desktop1.compile();
+
 
     }
 }
