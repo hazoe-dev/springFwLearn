@@ -1,11 +1,9 @@
 package dev.hazoe;
 
-public class Laptop {
-    public Laptop() {
-        System.out.println("Laptop obj created");
-    }
+public class Laptop implements Computer {
 
+    @Override
     public void compile(){
-        System.out.println("Compiling..");
+        System.out.println("Compiling using a laptop.");
     }
 }
