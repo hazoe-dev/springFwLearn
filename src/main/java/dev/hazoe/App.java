@@ -7,7 +7,13 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class App {
     public static void main(String[] args) {
         ApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
-        Desktop desktop = context.getBean(Desktop.class);
+
+        // method name is the same as bean name
+        Desktop desktop = context.getBean("desktop", Desktop.class);
         desktop.compile();
+
+        Laptop laptop = context.getBean("Beast", Laptop.class);
+        laptop.compile();
+
     }
 }
